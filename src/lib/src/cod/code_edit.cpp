@@ -385,7 +385,7 @@ void code_edit::start_cursor_blinking()
 
 void code_edit::for_each_cursor(const std::function<void(cursor&)>& func)
 {
-	utki::assert(func);
+	utki::assert(func != nullptr);
 	for (auto& c : this->cursors) {
 		func(c);
 		// TODO: check if cursors do not intersect
